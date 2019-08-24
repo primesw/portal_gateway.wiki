@@ -1,4 +1,5 @@
-
+Exemplo:
+![](https://github.com/primesw/portal_gateway/blob/master/request_soapui.png)
 
 Requisição:
 
