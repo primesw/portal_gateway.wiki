@@ -1,5 +1,5 @@
 
-> curl -i --user email@seudominio.com.br:suasenha -H "Content-Type: application/json" -H "Accept: application/json" -X POST -d '{ "employerDoc":"58.191.319/0001-21", "employeeIdType":"pis", "employeeId":"12901458698", "dataHoraInicio":"20190621", "dataHoraTermino":"20190622" }' http://localhost:8080/gateway/rest/leaf
+> curl -i --user email@seudominio.com.br:suasenha -H "Content-Type: application/json" -H "Accept: application/json" -X POST -d '{ "employerDoc":"58.191.319/0001-21", "employeeIdType":"pis", "employeeId":"12901458698", "dataHoraInicio":"20190621", "dataHoraTermino":"20190622" }' https://portal.primesw.com.br/gateway/rest/leaf
 
 
 > HTTP/1.1 200 OK
